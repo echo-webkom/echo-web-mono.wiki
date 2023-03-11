@@ -13,6 +13,10 @@
 - [Git Docs](https://git-scm.com/docs)
 - [GitHub CLI](https://cli.github.com/manual/index)
 
+## Sanity
+
+- [Query Cheat Sheet](https://www.sanity.io/docs/query-cheat-sheet)
+
 ## CI/CD
 
 - [Turborepo docs](https://turbo.build/repo/docs)
